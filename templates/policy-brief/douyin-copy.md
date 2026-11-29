@@ -1554,3 +1554,25 @@ Etsy 帮助中心（How to Verify Your Identity on Etsy / Identity Verification 
 **话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy开店 #身份验证 #Etsy运营
 
 **评论区引导**：你同意「店一定要开在老板自己名下」吗？你开店时验证卡在哪一步？评论区说说。
+
+## 知识讲解 KP.025 · Etsy 美国销售税：买家付、Etsy 交，不是你的收入
+
+- 成片：https://edit.openaigrowth.com/files/2ee10f309db88104bb76836b718fa0e15113ef8bbcd357719acf179cf79c3ee0/873a7e6981bb.mp4（31.6 秒）
+
+**封面**：美国订单的销售税 不用你交！
+**标题**：Etsy美国订单的销售税，平台替你交，但别算错账
+
+**正文**
+我们的看法：美国订单的销售税是买家付、Etsy 交，不是你的收入，对账时别把它算进销售额。
+
+Etsy 帮助中心（How US State Sales Tax and Fees Applies to Etsy Orders / Adding Sales Tax to Listings）：
+🇺🇸 订单寄往美国，Etsy 按各州法律自动计算、代收、代缴销售税，卖家开在哪个国家都一样
+🚫 卖家不能选择退出，Etsy 也不额外收代收代缴的费用
+⚙️ 后台的销售税设置只用于 Etsy 不代收的地区，而且只开放给美国卖家
+🧾 代收的税在收款账户 Sales and fees 里单独一行：Sales tax paid by buyer (Remitted)
+
+（规则以 Etsy 帮助中心为准；观点仅供参考，不构成税务建议）
+
+**话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy知识点 #美国销售税
+
+**评论区引导**：你对账的时候，有没有把销售税也算进过销售额？评论区说说。
