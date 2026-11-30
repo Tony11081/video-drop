@@ -1603,3 +1603,26 @@ Etsy 帮助中心（How to Create a Listing / Newly Crafted 2026 年 3 月更新
 **话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy运营 #Etsy标题 #商品链接
 
 **评论区引导**：你同意「老链接是资产、别删了重发」吗？你以前为改标题删过商品吗？评论区说说。
+
+## 知识讲解 KP.026 · Etsy 运费升级：加急费是加上去的，只填差价
+
+- 成片：https://edit.openaigrowth.com/files/2ee10f309db88104bb76836b718fa0e15113ef8bbcd357719acf179cf79c3ee0/86928e8a6417.mp4（34.4 秒）
+
+**封面**：加急运费填错 买家付两遍
+**标题**：Etsy加急运费是加上去的，填全价买家多付一遍
+
+**正文**
+我们的看法：Etsy 的运费升级是加在原运费上的，升级价只填加急比普通贵出的差价，别填快递全价——填成全价，买家等于付了两遍运费。
+
+Etsy 帮助中心（How to Set Up Shipping Information）：
+🚚 运费升级＝买家多付钱、换更快的寄送，结账时自己选
+➕ 固定价升级是加在基础运费上，不是替换：运费 $5 + 升级 $10，买家付 $15
+⚙️ 开关：Shop Manager › Settings › Shipping settings › Rates & upgrades › Shipping upgrades 选 Enabled
+🌍 可以只设国内、只设国际，或者两个都设
+📦 一单里只要有一件能升级，买家就能选，整单每件都按升级走
+
+（规则以 Etsy 帮助中心为准；观点仅供参考）
+
+**话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy知识点 #Etsy运费
+
+**评论区引导**：你店里的加急运费，填的是差价还是快递全价？评论区说说。
