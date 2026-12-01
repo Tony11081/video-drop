@@ -1653,3 +1653,28 @@ Etsy 官方社区公告（Etsy search visibility page）：
 **话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy运营 #Etsy搜索 #Etsy排名
 
 **评论区引导**：你同意「关键词只是门票，排名看首图和客服」吗？你的首图是不是拼图？评论区说说。
+
+## 知识讲解 KP.027 · 店铺公告 Shop announcement：公告管通知，描述管要紧事
+
+- 成片：https://edit.openaigrowth.com/files/2ee10f309db88104bb76836b718fa0e15113ef8bbcd357719acf179cf79c3ee0/8a1b38dfabbb.mp4（34.4 秒）
+
+**封面**：店铺公告 排在商品下面
+**标题**：Etsy店铺公告排在商品下面，要紧事别只写这里
+
+**正文**
+我们的看法：公告排在商品下面，买家不一定划得到——交期、定制规则这些要紧事，要写进商品描述；公告只放有时效的通知。
+
+Etsy 帮助中心（How to Add a Shop Announcement and Shop Title）：
+📌 店铺公告显示在店铺首页、商品列表的下方，适合写促销、休假这类通知
+✂️ 官方原话：Keep your announcement short and sweet.（要简短）
+🖥 电脑端：Shop Manager › Sales Channels 下店名旁的铅笔 › Announcement › 添加或编辑 › 保存
+📱 卖家 App：More › Shop settings › Shop appearance › Shop announcement
+🚪 店铺还没开张，加不了公告
+📅 店铺语言不是英语时，公告日期可能不更新，官方建议把日期手动写在第一行
+🏷 店名下面那行店铺标题最多 55 个字符，编辑时能预览在 Google 搜索结果里的样子
+
+（规则以 Etsy 官方帮助中心为准；观点仅供参考）
+
+**话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy知识点 #Etsy店铺装修
+
+**评论区引导**：你的店铺公告现在写的是什么？交期写在公告里还是商品描述里？评论区说说。
