@@ -1757,3 +1757,27 @@ Etsy 卖家手册（Two New Ways to Step Up Your Shipping Strategy）写明：
 **话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy运营 #定制店 #Etsy发货
 
 **评论区引导**：你的店现货和定制是分开写处理时间，还是共用一个天数？你会怎么拆？评论区说说。
+
+## 知识讲解 KP.029 · 停用和删除：不卖的商品先停用，别急着删
+
+- 成片：https://edit.openaigrowth.com/files/2ee10f309db88104bb76836b718fa0e15113ef8bbcd357719acf179cf79c3ee0/6ccc69f56dc2.mp4（33.5 秒）
+
+**封面**：不卖的商品 删了就找不回来
+**标题**：Etsy商品不卖了别急着删，停用随时能恢复
+
+**正文**
+我们的看法：季节款、断货款先停用别删——停用的商品还留在后台，下次直接恢复，不用从头再写一遍；删掉的商品找不回来。
+
+Etsy 帮助中心（How to Deactivate a Listing / How to Delete a Listing）写明：
+🙈 停用 Deactivate：商品从店铺页撤下，买家买不了，但还留在 Shop Manager 里，随时能重新激活
+🖥 停用：Shop Manager › Listings › 勾选商品 › 页面上方 Deactivate
+🔁 恢复：Listings › Listing status 选 Inactive › 勾选 › Activate
+⏳ 停用不会暂停 4 个月的上架期；停用期间过期了，要先付 $0.20 续上架才能恢复
+🆓 没过期的商品重新激活不收费
+🗑 删除 Delete：删掉的商品找不回来
+
+（规则以 Etsy 官方帮助中心为准；观点仅供参考）
+
+**话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy知识点 #Etsy上架
+
+**评论区引导**：你店里不卖的旧款，是停用了还是直接删了？评论区说说。
