@@ -1784,7 +1784,7 @@ Etsy 帮助中心（How to Deactivate a Listing / How to Delete a Listing）写�
 
 ## EP.048 · 实拍图规则松了：首图随你修，真图必须有
 
-- 成片：CHENGPIAN
+- 成片：https://edit.openaigrowth.com/files/2ee10f309db88104bb76836b718fa0e15113ef8bbcd357719acf179cf79c3ee0/374305140d70.mp4（69.4 秒）
 
 **封面**：实拍图规则松了 真图一张不能少
 **标题**：Etsy商品图规则放宽了4处，但每个商品还是得有一张没修过的原图
