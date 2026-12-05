@@ -1833,7 +1833,7 @@ Etsy 帮助中心（Can I Create or Edit Multiple Listings at Once?）写明：
 
 - 成片：https://edit.openaigrowth.com/files/2ee10f309db88104bb76836b718fa0e15113ef8bbcd357719acf179cf79c3ee0/5b86166fc481.mp4（74.4 秒）
 
-**封面**：包裹卡放二维码 Etsy点名不行
+**封面**：二维码引流出站 Etsy点名不行
 **标题**：Etsy站外交易政策10月更新：二维码引流、结账后补收关税运费，全都不行
 
 **正文**
