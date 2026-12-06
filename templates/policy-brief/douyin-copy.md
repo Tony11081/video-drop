@@ -1885,3 +1885,28 @@ Etsy 禁售商品政策（Prohibited Items Policy，2026 年 10 月 6 日更新�
 **话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy运营 #Etsy新规 #Etsy封店
 
 **评论区引导**：你店里的描述写过「缓解」「治疗」这类词吗？你同意「雷在描述不在品类」吗？评论区说说。
+
+## 知识讲解 KP.031 · 库存 SKU：别用 O 和 I，4–8 个字符就够
+
+- 成片：https://edit.openaigrowth.com/files/2ee10f309db88104bb76836b718fa0e15113ef8bbcd357719acf179cf79c3ee0/8526bcb0a1a2.mp4（31.9 秒）
+
+**封面**：SKU里有O和I 打包准拿错
+**标题**：Etsy库存SKU怎么编？这2个字母千万别用
+
+**正文**
+我们的看法：SKU 不是写给系统看的，是写给打包的人看的——按材质、颜色编，拿货一眼就对。
+
+Etsy 帮助中心（How to Use SKU for Your Inventory）写明：
+🔢 SKU 可以用数字、字母，或者两者混着写
+🖥 填在哪：编辑商品 › Inventory and pricing › SKU › 点 Publish
+📏 多数商品建议 4–8 个字符；加字母能避免同一个编号用两次
+🚫 别用字母 O 和 I（容易看成数字），别用逗号、斜杠（可能把 Excel 这类软件搞乱）
+🔍 编好后可在 Shop Manager 的 Listings 搜索框直接搜，Quick edit 里能看、能加、能改
+官方例子：丝绒、棉、丝三种缎带 → RV101、RC101、RS101
+
+（规则以 Etsy 官方帮助中心为准；观点仅供参考）
+
+**话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy知识点 #库存管理
+
+**评论区引导**：你的 SKU 是怎么编的？按材质、颜色还是按货架位置？评论区说说。
+
