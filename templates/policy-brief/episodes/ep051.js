@@ -1,0 +1,72 @@
+/* EP.051 · Etsy Seller Policy §3a Reviews (Last updated Oct 5, 2026)
+   Source (read 2026-12-07): etsy.com/legal/sellers/ "Last updated on Oct 5, 2026", Section 3 Feedback, Cases and Your Success.
+   - §3a: buyers can review (1–5 stars, photo/video) within 100 days of delivery (or max estimated delivery date);
+     digital items 100 days from first download or within 12 months of purchase, whichever first; buyers can edit within 100 days.
+   - Seller on unfavorable review: "you can reach out to the buyer or leave a response."
+   - Reviews and responses may not: contain graphic/obscene content; be about things outside the seller's control
+     (shipping carrier, Etsy, third party); include shilling or otherwise falsely inflate a shop's review score.
+   - §1c: no duplicate shops or manipulating clicks, carts or sales. §2c.i Interference: purchasing solely to leave a negative review.
+   - §3d: more fulfilled orders and good reviews "may result in higher visibility"; violations may lead to limited visibility,
+     payment account restrictions/reserves, deactivation, suspension or termination incl. related accounts.
+   · OUR TAKE (our judgement): reviews can only be earned, not bought; handle bad reviews by message first, buyers can edit within 100 days. */
+window.EP = {
+  speed: 1.3, lead: 0.30, tail: 3.0,
+  episode: "EP.051",
+  source: "SOURCE · ETSY SELLER POLICY · §3a REVIEWS",
+  tts: { id: "b70ce9514e02", voice: "zh-CN-Bo:MAI-Voice-2.1", gap: 0.3 },
+  follow: "关注 · 每天一条 Etsy 政策速递",
+  unit: "RULE", rail: ["01", "02", "03"],
+  voice: [
+    { dur: 2.629, cap: "刷出来的好评，可能换来封号", keys: ["封号"],
+      scene: { type: "hook", video: "a987efc6fb03", from: 1, kicker: "REVIEWS · 评价规则", scanTag: "SHILLING",
+               lines: ["刷出来的好评"], marked: "可能换来封号" } },
+    { dur: 6.735, cap: "Etsy卖家政策10月5日更新|评价规则写在第3节", keys: ["第3节"],
+      scene: { type: "index", label: "ETSY SELLER POLICY · OCT 5 2026", n: 3, title: ["评价规则", "三条线"], sub: "Section 3a · Reviews",
+               items: ["100 天评价窗口", "评价里不能写什么", "刷评 · 操纵 · 恶意差评"] } },
+    { dur: 6.258, cap: "第一，买家收货后100天内都能评|1到5星，还能带照片视频", keys: ["100天内"],
+      scene: { type: "rows", rule: 1, kicker: "01 · 评价窗口", title: ["收货后", "100 天"],
+               rows: [["ok", "收货后 100 天内可评", "Within 100 days of delivery"], ["plain", "1–5 星 · 照片视频", "Star rating · Photo · Video"], ["warn", "100 天内随时能改", "Buyers can edit"]],
+               on: [0.25, 0.6, 1.1] } },
+    { dur: 3.159, cap: "这100天里，买家随时可以改评价", keys: ["随时可以改"] },
+    { dur: 4.79, cap: "数字商品从首次下载算100天|且不超过购买后1年", keys: ["首次下载"],
+      scene: { type: "split", rule: 1, h: 440, kicker: "01 · 实物和数字商品", title: ["窗口", "怎么算"],
+               left: { name: "PHYSICAL · 实物", big: "100 天", sub: "From delivery",
+                       items: [["plain", "从收货算"]] },
+               right: { name: "DIGITAL · 数字", big: "100 天", sub: "From first download",
+                        items: [["warn", "不超过购买后 1 年"]] },
+               on: [0.1, 0.45] } },
+    { dur: 3.576, cap: "第二，评价和卖家回复里|都不能有粗俗内容", keys: ["粗俗内容"],
+      scene: { type: "rows", rule: 2, kicker: "02 · 评价和回复都管", title: ["这些", "不能写"],
+               rows: [["bad", "粗俗内容", "Graphic · Obscene"], ["bad", "卖家控制不了的事", "Carrier · Etsy · Third party"], ["bad", "虚抬评分", "Falsely inflate"]],
+               on: [0.25, 1.1, 1.7] } },
+    { dur: 6.776, cap: "也不能评卖家控制不了的事|比如快递、Etsy或者第三方", keys: ["控制不了"] },
+    { dur: 5.184, cap: "第三，刷评、虚抬店铺评分|政策明确禁止", keys: ["明确禁止"],
+      scene: { type: "rows", rule: 3, kicker: "03 · 操纵评价", title: ["刷评", "就是违规"],
+               rows: [["bad", "刷评 · 虚抬评分", "Shilling"], ["bad", "多开店刷点击加购销量", "Clicks · Carts · Sales"], ["warn", "为留差评专门下单", "Interference"]],
+               on: [0.25, 1.1, 2.1] } },
+    { dur: 5.242, cap: "开多个店刷点击、加购和销量|也不行", keys: ["多个店"] },
+    { dur: 3.567, cap: "反过来，专门下单只为留差评|也算违规", keys: ["留差评"] },
+    { dur: 4.539, cap: "违规可能被限流、限收款|甚至连关联账户一起封号", keys: ["关联账户"],
+      scene: { type: "rows", kicker: "RISK · 违反会怎样", title: ["后果", "不止一家店"],
+               rows: [["warn", "限流", "Limit visibility"], ["bad", "限制收款账户", "Payment restrictions"], ["bad", "关联账户一起封", "Related accounts"]],
+               at: [0.15, 0.4, 0.65] } },
+    { dur: 3.929, cap: "我们的看法很简单|评价只能挣，买不来", keys: ["只能挣"],
+      scene: { type: "split", h: 440, kicker: "OUR TAKE · Shopwright 观点", title: ["评价", "只能挣"],
+               left: { name: "BOUGHT · 买来的", big: "刷评", sub: "拿整个店去赌",
+                       items: [["bad", "可能封号"]] },
+               right: { name: "EARNED · 挣来的", big: "好评", sub: "可能提高曝光",
+                        items: [["ok", "政策写明"]] },
+               on: [0.2, 1.1] } },
+    { dur: 4.391, cap: "政策说好评多可能提高曝光|刷评就是拿整个店去赌", keys: ["整个店"] },
+    { dur: 7.467, cap: "我们的建议：收到差评先别公开吵|私信把问题解决|买家100天内还能自己改", keys: ["私信"],
+      scene: { type: "rows", kicker: "OUR TAKE · 我们的建议", title: ["差评", "先私信"],
+               rows: [["plain", "先别公开吵", "我们的建议"], ["ok", "私信把问题解决", "Reach out to the buyer"], ["ok", "买家 100 天内能改", "Buyers can edit"]],
+               at: [0.15, 0.4, 0.7] } },
+    { dur: 7.861, cap: "先做三件事：包裹卡别写好评返现|停掉刷单|差评先私信", keys: ["三件事"],
+      scene: { type: "checklist", kicker: "TODO · 今天", title: ["先做", "三件事"],
+               items: ["包裹卡别写好评返现", "停掉刷单和小号", "差评先私信解决"], at: [0.2, 0.45, 0.7] } },
+    { dur: 6.245, cap: "好评只能挣不能买|关注我，每天一条Etsy政策速递", keys: ["只能挣"],
+      scene: { type: "cta", video: "9bd10b6c4368", from: 1, kicker: "OUR TAKE · Shopwright 观点", title: ["好评只能挣", "不能买"],
+               word: "Shopwright", url: "openaigrowth.com", note: "Etsy 政策速递" } },
+  ],
+};
