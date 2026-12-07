@@ -1936,3 +1936,27 @@ Etsy 卖家政策（2026-10-05 更新）第 3 节写明：
 **话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy政策 #店铺评价 #Etsy封店
 
 **评论区引导**：好评返现卡你还在用吗？你觉得算不算刷评？评论区说说。
+
+
+## 知识讲解 KP.032 · 店铺 Logo 和横幅尺寸：按推荐做，别卡最低线
+
+- 成片：https://edit.openaigrowth.com/files/2ee10f309db88104bb76836b718fa0e15113ef8bbcd357719acf179cf79c3ee0/f6f04d59ff71.mp4（29.6 秒）
+
+**封面**：横幅宽不到1200像素 直接不达标
+**标题**：Etsy店铺Logo和横幅多大？宽不到1200就不达标
+
+**正文**
+我们的看法：门面图别卡着最低线做——横幅直接按推荐的 1600×400 出，Logo 少放字，缩小了也要看得清。
+
+Etsy 帮助中心（Requirements and Best Practices for Images in Your Etsy Shop / How to Customize Your Shop's Appearance）写明：
+🖼 Logo 推荐尺寸：500×500 像素
+🖥 Logo 在哪换：Shop Manager › Settings › Your shop › Logo › Add，上传后能裁剪
+📏 小横幅（Mini）最低 1200×160，推荐 1600×213
+📐 大横幅（Big）最低 1200×300，推荐 1600×400
+🚫 店铺图片支持 jpg、gif、png、svg、heic，但动图 GIF 和透明背景 PNG 不支持
+
+（规则以 Etsy 官方帮助中心为准；观点仅供参考）
+
+**话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy知识点 #店铺装修
+
+**评论区引导**：你的店铺现在用的是小横幅、大横幅，还是干脆没放？评论区说说。
