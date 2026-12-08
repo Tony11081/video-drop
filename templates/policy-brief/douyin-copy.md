@@ -1988,3 +1988,27 @@ Etsy 帮助中心（How to Open a Second Shop on Etsy）和卖家政策（2026-1
 **话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy政策 #Etsy多店铺 #Etsy封店
 
 **评论区引导**：你开第二家店，是为了做新品线，还是给老店留后路？你同意「多开店不是备胎」吗？
+
+
+## 知识讲解 KP.033 · 复制商品 Copy a listing：同款换色别从零填
+
+- 成片：https://edit.openaigrowth.com/files/2ee10f309db88104bb76836b718fa0e15113ef8bbcd357719acf179cf79c3ee0/f5eb6e6d4775.mp4（32.9 秒）
+
+**封面**：同款换色还从零填表？复制1次就够
+**标题**：Etsy同款换个颜色，别再从零填表：复制商品3步搞定
+
+**正文**
+我们的看法：同款换色、换尺寸就用复制，信息不用重填；但发布前一定先把标题和图片换成新款。
+
+Etsy 帮助中心（Can I Create or Edit Multiple Listings at Once? / How to Create a Listing）写明：
+🖥 电脑端：Shop Manager › Listings › 商品旁的齿轮菜单 › Copy（在售、已售罄的商品都能复制）
+📄 复制会生成一个全新商品，原商品的信息全部带上
+🔗 新商品有自己的新链接
+⚠️ 打开的页面看着像编辑页，但改的是副本，不是原商品，改完点 Publish
+📱 卖家 App：右上角 + › Copy an existing listing
+
+（规则以 Etsy 官方帮助中心为准；观点仅供参考）
+
+**话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy知识点 #Etsy上架
+
+**评论区引导**：你上新同款是复制改一改，还是每次都从头填？评论区说说。
