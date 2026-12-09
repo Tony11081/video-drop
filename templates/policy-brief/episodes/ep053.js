@@ -1,0 +1,86 @@
+/* EP.053 · Buyer help requests → cases (seller side)
+   Sources (read 2026-12-09, pages show no updated date):
+   - help.etsy.com/hc/en-us/articles/13241489600919-How-to-Answer-a-Help-Request-from-a-Buyer:
+     buyer reports a problem in Messages, labeled "Help requests", seller also gets an email;
+     "You have 48 hours from the time of the help request to respond and resolve the buyer's issue before the buyer can open a case."
+     Etsy's policies "take precedence over a shop's policies" in a case.
+   - help.etsy.com/hc/en-gb/articles/360016126873-How-to-Resolve-a-Case-from-a-Buyer:
+     reasons: non-delivery / not as described / damaged / arrived 7+ days after max estimated delivery date;
+     max EDD passed + 48 hours since contacting seller; non-delivery 7+ days after max EDD; "Once eligible, buyers have 30 days to open a case";
+     cases opened before 7 May 2026 follow the earlier policy; Etsy reviews (delivery status + Purchase Protection);
+     more info requested in case log + email, "you must respond"; eligible buyer gets full refund, Etsy may refund and recoup from Payment account;
+     Shop Manager › Help › Cases; request a review after closure.
+   · OUR TAKE (our judgement): once a case opens the decision is Etsy's; the 48-hour help request is the only window the seller controls. */
+window.EP = {
+  speed: 1.3, lead: 0.30, tail: 3.0,
+  episode: "EP.053",
+  source: "SOURCE · ETSY HELP CENTER · HELP REQUESTS + CASES",
+  tts: { id: "6d0ed9556be4", voice: "zh-CN-Bo:MAI-Voice-2.1", gap: 0.3 },
+  follow: "关注 · 每天一条 Etsy 政策速递",
+  unit: "RULE", rail: ["01", "02", "03"],
+  voice: [
+    { dur: 2.554, cap: "买家点了求助|你只有48小时", keys: ["48小时"],
+      scene: { type: "hook", video: "e40daee0c513", from: 1, kicker: "HELP REQUEST · 买家求助", scanTag: "48 HOURS",
+               lines: ["买家点了求助"], marked: "只有 48 小时" } },
+    { dur: 5.053, cap: "买家在私信里发起求助|你还会收到一封邮件", keys: ["发起求助"],
+      scene: { type: "path", title: ["买家求助", "Help request"], file: "MESSAGES · 私信", crumbs: ["Etsy 私信", "标成 Help request", "同时发邮件"] } },
+    { dur: 4.031, cap: "过了48小时还没解决|买家就能开纠纷", keys: ["开纠纷"],
+      scene: { type: "figure", big: "48 小时", sub: "求助之后 · 买家才能开纠纷",
+               rows: [["warn", "48 小时内回复并解决"], ["bad", "没解决 · 买家可以开纠纷"]],
+               on: [0.15, 0.55] } },
+    { dur: 7.241, cap: "纠纷原因有四种：没收到货、货不对版|到货损坏，还有晚到7天以上", keys: ["四种"],
+      scene: { type: "index", label: "ETSY HELP CENTER · CASES", n: 4, title: ["纠纷原因", "四种"], sub: "How to Resolve a Case",
+               items: ["没收到货 · Non-delivery", "货不对版 · Not as described", "到货损坏 · Damaged", "晚到 7 天以上 · Late"] } },
+    { dur: 6.446, cap: "第一，开纠纷有门槛：最长预计送达日已过|而且联系你满48小时", keys: ["有门槛"],
+      scene: { type: "rows", rule: 1, kicker: "01 · 开纠纷门槛", title: ["开纠纷", "有门槛"],
+               rows: [["plain", "最长预计送达日已过", "Max delivery date"], ["plain", "联系卖家满 48 小时", "48 hours"], ["warn", "没收到货 · 再过 7 天以上", "7+ days"]],
+               on: [0.15, 0.55, 1.1] } },
+    { dur: 4.82, cap: "没收到货的，要过了|最长预计送达日7天以上", keys: ["7天以上"] },
+    { dur: 4.478, cap: "符合条件后|买家有30天可以开纠纷", keys: ["30天"],
+      scene: { type: "figure", rule: 1, big: "30 天", sub: "符合条件后 · 买家开纠纷的期限",
+               rows: [["plain", "Once eligible · 30 days"], ["plain", "5 月 7 日前开的纠纷按旧规"]],
+               on: [0.2, 0.6] } },
+    { dur: 5.082, cap: "第二，纠纷由Etsy来判|主要看物流状态和购买保障", keys: ["Etsy来判"],
+      scene: { type: "split", rule: 2, h: 440, kicker: "02 · 谁来判", title: ["谁来判", "看什么"],
+               left: { name: "DECIDES · 判的人", big: "Etsy", sub: "Case review",
+                       items: [["plain", "审核这笔订单"]] },
+               right: { name: "LOOKS AT · 看什么", big: "物流", sub: "Delivery status",
+                        items: [["ok", "购买保障资格"]] },
+               on: [0.1, 0.5] } },
+    { dur: 5.304, cap: "Etsy要材料，会写进纠纷记录并发邮件|你必须回复", keys: ["必须回复"],
+      scene: { type: "rows", rule: 2, kicker: "CASE LOG · 纠纷记录", title: ["要材料", "必须回"],
+               rows: [["warn", "写进纠纷记录", "Case log"], ["warn", "同时发邮件", "Email"], ["bad", "你必须回复", "You must respond"]],
+               at: [0.1, 0.35, 0.6] } },
+    { dur: 5.82, cap: "买家符合条件就拿全额退款|不在保障范围的钱，从你的付款账户扣", keys: ["全额退款"],
+      scene: { type: "rows", rule: 2, kicker: "REFUND · 退款", title: ["全额退款", "谁出钱"],
+               rows: [["ok", "买家拿全额退款", "Full refund"], ["warn", "保障范围外的钱", "从付款账户扣"]],
+               at: [0.12, 0.5] } },
+    { dur: 4.41, cap: "第三，在纠纷里|Etsy的政策优先于你的店铺政策", keys: ["优先于"],
+      scene: { type: "split", rule: 3, h: 440, kicker: "03 · 谁的政策算数", title: ["Etsy 政策", "优先"],
+               left: { name: "ETSY POLICY · 平台政策", big: "优先", sub: "Takes precedence",
+                       items: [["ok", "纠纷按它判"]] },
+               right: { name: "SHOP POLICY · 店铺政策", big: "其次", sub: "May protect you",
+                        items: [["plain", "可能保护你"]] },
+               on: [0.1, 0.5] } },
+    { dur: 4.358, cap: "我们的看法是，纠纷一开|主动权就交给了Etsy", keys: ["主动权"],
+      scene: { type: "split", h: 440, kicker: "OUR TAKE · Shopwright 观点", title: ["纠纷一开", "主动权交出"],
+               left: { name: "HELP REQUEST · 求助期", big: "48h", sub: "你自己做主",
+                       items: [["ok", "我们的看法"]] },
+               right: { name: "CASE · 纠纷", big: "Etsy", sub: "Etsy 来判",
+                        items: [["bad", "主动权交出"]] },
+               on: [0.2, 0.6] } },
+    { dur: 4.496, cap: "48小时求助期|是你唯一能自己做主的时间", keys: ["自己做主"] },
+    { dur: 3.315, cap: "店铺写了不退不换|在纠纷里也不一定挡得住", keys: ["挡得住"],
+      scene: { type: "rows", kicker: "OUR TAKE · 我们的建议", title: ["不退不换", "挡不住"],
+               rows: [["bad", "写了不退不换", "我们判断挡不住"], ["ok", "求助当天就回", "我们的建议"], ["ok", "先给补发或退款方案", "再讲道理"]],
+               at: [0.08, 0.42, 0.68] } },
+    { dur: 5.898, cap: "我们的建议：求助当天就回|先给补发或退款方案，再讲道理", keys: ["当天就回"] },
+    { dur: 6.492, cap: "先做三件事：打开邮件提醒|每单传物流单号，送达日按实际填", keys: ["三件事"],
+      scene: { type: "checklist", kicker: "TODO · 今天", title: ["先做", "三件事"],
+               items: ["打开邮件提醒", "每单传物流单号", "送达日按实际填"], at: [0.2, 0.45, 0.7] } },
+    { dur: 2.352, cap: "求助才是最后的窗口", keys: ["最后的窗口"],
+      scene: { type: "cta", video: "9ea11d7c6ec8", from: 0.5, kicker: "OUR TAKE · Shopwright 观点", title: ["求助", "才是最后窗口"],
+               word: "Shopwright", url: "openaigrowth.com", note: "Etsy 政策速递" } },
+    { dur: 2.995, cap: "关注我，每天一条Etsy政策速递", keys: ["关注我"] },
+  ],
+};
