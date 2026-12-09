@@ -2039,3 +2039,27 @@ Etsy 帮助中心（How to Answer a Help Request from a Buyer / How to Resolve a
 **话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy政策 #Etsy纠纷 #跨境售后
 
 **评论区引导**：你同意「纠纷一开主动权就没了」吗？买家点求助，你一般多久回？
+
+## 知识讲解 KP.034 · 精选商品 Featured listings：首页 4 个格别空着
+
+- 成片：https://edit.openaigrowth.com/files/2ee10f309db88104bb76836b718fa0e15113ef8bbcd357719acf179cf79c3ee0/59902b0aafcb.mp4（32.0 秒）
+
+**封面**：店铺首页精选位 只有4个
+**标题**：Etsy店铺首页精选位只有4个，多选的会排队补位
+
+**正文**
+我们的看法：首页 4 个精选位别空着，放最能代表你店的款，再多勾几个排进队列当替补。
+
+Etsy 帮助中心（How to Customize Your Shop's Appearance）写明：
+⭐ 店铺首页最多精选 4 个商品
+🖥 电脑端：Shop Manager › Listings › 点商品上的星标
+📍 精选商品显示在店铺公告上方
+✅ 只能精选在售（active）的商品
+🔁 选超过 4 个会进队列，前面的从店里撤下，后面的才显示
+↕️ 侧栏 Featured listings › Manage 拖动排序，改完立刻生效
+
+（规则以 Etsy 官方帮助中心为准；观点仅供参考）
+
+**话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy知识点 #Etsy店铺装修
+
+**评论区引导**：你店铺首页的 4 个精选位放的是哪几款？还是一直空着？评论区说说。
