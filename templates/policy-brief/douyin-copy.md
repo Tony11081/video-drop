@@ -2063,3 +2063,28 @@ Etsy 帮助中心（How to Customize Your Shop's Appearance）写明：
 **话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy知识点 #Etsy店铺装修
 
 **评论区引导**：你店铺首页的 4 个精选位放的是哪几款？还是一直空着？评论区说说。
+
+## 知识讲解 KP.035 · 商品图替代文字 Alt text：不写，Etsy 用 AI 替你写
+
+- 成片：https://edit.openaigrowth.com/files/2ee10f309db88104bb76836b718fa0e15113ef8bbcd357719acf179cf79c3ee0/6fe547c697ac.mp4（32.3 秒）
+
+**封面**：图片描述不写 AI替你写
+**标题**：Etsy图片替代文字最多250字符，不写AI替你写
+
+**正文**
+我们的看法：每张图都自己写替代文字，细节图和尺寸图更要写，别把描述交给 AI 去猜。
+
+Etsy 帮助中心（How to Add a Text Alternative to Your Listing Images）写明：
+👁 替代文字（Alt text）是给看不见图片的买家的图片描述，页面上不显示
+🌐 店铺默认语言是英语才能加
+🖥 电脑端：Shop Manager › Listings › 选商品 › 选图片 › Alt text 写描述 › Apply
+✍️ 描述要简洁：最多 250 个字符，每张图都能单独写
+🚫 往里塞店名、标题、描述、标签、SKU，对 SEO 没有额外好处
+✅ 该写：长什么样、什么质感、和照片里其他东西比有多大
+🤖 不写的话，Etsy 会用 AI 自动补一段描述
+
+（规则以 Etsy 官方帮助中心为准；观点仅供参考）
+
+**话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy知识点 #Etsy商品图
+
+**评论区引导**：你的商品图写过替代文字吗？还是一直让 Etsy 自动补？评论区说说。
