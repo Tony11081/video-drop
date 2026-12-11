@@ -1,0 +1,73 @@
+/* EP.055 · Terms of Use §11 / §12 — dispute resolution (effective Dec 16, 2026)
+   Source (read 2026-12-11): etsy.com/legal/terms ("This policy is effective on December 16, 2026.", "Last updated on Nov 23, 2026")
+   + old version etsy.com/legal/policy/terms-of-use-effective-through-december/1511358430874.
+   - §11 "applies only if you are a user in North or South America"; binding individual arbitration,
+     "waiving the right to sue in court, have a trial by jury, or participate in a class or representative action".
+   - 11.A exceptions: small claims court; injunctive relief in court for IP infringement/misuse.
+   - 11.F batch arbitration: "if within a 90-day period, 10 or more claimants ..." (old version: 25), "batches of up to 100 claimants each".
+   - 11.G "If you are a new user of our Services, you can opt out ... within 30 days after you first accept the Terms" (email arbitrationoptout@etsy.com).
+   - §12 Rest of World (Europe, Asia, Africa ...): "exclusively governed by Irish law", "decided in the courts of Ireland" (Australia: Australian law/courts).
+   · OUR TAKE (our judgement): §11 doesn't apply to China-based sellers; opt-out tutorials are irrelevant to them;
+     suing Etsy cross-border is unrealistic for small sellers — in-platform appeals and kept evidence are what work. Not legal advice. */
+window.EP = {
+  speed: 1.3, lead: 0.30, tail: 3.0,
+  episode: "EP.055",
+  source: "SOURCE · ETSY TERMS OF USE §11–12 · EFFECTIVE DEC 16, 2026",
+  tts: { id: "1344a73d6419", voice: "zh-CN-Bo:MAI-Voice-2.1", gap: 0.3 },
+  follow: "关注 · 每天一条 Etsy 政策速递",
+  unit: "RULE", rail: ["01", "02", "03"],
+  voice: [
+    { dur: 2.462, cap: "仲裁这一节|中国卖家用不上", keys: ["用不上"],
+      scene: { type: "hook", video: "de96a55e825b", from: 1, kicker: "TERMS OF USE · 新版使用条款", scanTag: "§11 ARBITRATION",
+               lines: ["仲裁这一节"], marked: "中国卖家用不上" } },
+    { dur: 3.949, cap: "12月16日|Etsy新版使用条款生效", keys: ["新版使用条款"],
+      scene: { type: "date", kicker: "TERMS OF USE · 即将生效", big: ["12.16", "2026"], size: 190,
+               tiles: [["第 11 节 · §11", "南北美洲", "warn", 54], ["第 12 节 · §12", "其他地区", "plain", 54]],
+               lines: ["Etsy 新版使用条款"], must: "争议怎么解决，按地区分两套" } },
+    { dur: 4.277, cap: "第11节写的是强制个人仲裁", keys: ["强制个人仲裁"] },
+    { dur: 2.038, cap: "但只适用南北美洲的用户", keys: ["南北美洲"] },
+    { dur: 5.772, cap: "第一，美洲用户放弃起诉|陪审团和集体诉讼", keys: ["集体诉讼"],
+      scene: { type: "rows", rule: 1, kicker: "01 · §11 美洲用户", title: ["放弃", "三件事"],
+               rows: [["bad", "上法院起诉", "Sue in court"], ["bad", "陪审团审理", "Jury trial"], ["bad", "集体诉讼", "Class action"]],
+               at: [0.1, 0.3, 0.5] } },
+    { dur: 4.605, cap: "例外只有两个：小额法庭|和知识产权禁令", keys: ["小额法庭"],
+      scene: { type: "split", rule: 1, h: 440, kicker: "01 · 例外", title: ["仍可上法院", "只有两种"],
+               left: { name: "EXCEPTION · 例外", big: "小额", sub: "Small claims court",
+                       items: [["ok", "小额法庭"]] },
+               right: { name: "EXCEPTION · 例外", big: "知产", sub: "IP injunctive relief",
+                        items: [["ok", "知识产权禁令"]] },
+               on: [0.1, 0.5] } },
+    { dur: 6.033, cap: "第二，批量仲裁门槛从25人降到10人|每批最多100人", keys: ["10人"],
+      scene: { type: "figure", rule: 2, big: "25→10", sub: "Batch arbitration · 90 天内",
+               rows: [["warn", "10 人以上类似请求就分批仲裁"], ["plain", "每批最多 100 人"]],
+               on: [0.15, 1.3] } },
+    { dur: 6.182, cap: "第三，新用户首次同意条款后30天内|可以发邮件退出仲裁", keys: ["30天内"],
+      scene: { type: "figure", rule: 3, big: "30 天", sub: "Opt out · 仅限新用户",
+               rows: [["ok", "首次同意条款后 30 天内"], ["plain", "发邮件申请退出仲裁"]],
+               on: [0.15, 0.55] } },
+    { dur: 2.754, cap: "那亚洲卖家呢？看第12节", keys: ["第12节"],
+      scene: { type: "split", h: 440, kicker: "§11 vs §12 · 按地区", title: ["你在哪", "就按哪套"],
+               left: { name: "§11 · 南北美洲", big: "仲裁", sub: "纽约州法律",
+                       items: [["warn", "强制个人仲裁"]] },
+               right: { name: "§12 · 欧亚非等", big: "爱尔兰", sub: "Irish law · courts",
+                        items: [["ok", "爱尔兰法院"]] },
+               on: [0.1, 0.6] } },
+    { dur: 2.997, cap: "按爱尔兰法律|由爱尔兰法院解决", keys: ["爱尔兰法院"] },
+    { dur: 4.822, cap: "我们的看法：网上的退出仲裁教程|对中国卖家基本没用", keys: ["基本没用"],
+      scene: { type: "split", h: 440, kicker: "OUR TAKE · Shopwright 观点", title: ["别打官司", "留证据"],
+               left: { name: "NOT FOR YOU · 我们判断", big: "教程", sub: "退出仲裁",
+                       items: [["bad", "中国卖家用不上"]] },
+               right: { name: "WHAT WORKS · 管用", big: "证据", sub: "申诉 + 留档",
+                        items: [["ok", "平台里的申诉"]] },
+               on: [0.2, 1.6] } },
+    { dur: 5.635, cap: "我们判断，小卖家真和Etsy有纠纷|跨国打官司也不现实", keys: ["不现实"] },
+    { dur: 5.016, cap: "真正管用的，是平台里的申诉|和平时留好的证据", keys: ["留好的证据"] },
+    { dur: 6.664, cap: "先做三件事：确认店铺注册地|留好订单和沟通记录|被下架就按流程申诉", keys: ["三件事"],
+      scene: { type: "checklist", kicker: "TODO · 今天", title: ["先做", "三件事"],
+               items: ["确认店铺注册地", "留好订单和沟通记录", "被下架按流程申诉"], at: [0.2, 0.45, 0.7] } },
+    { dur: 2.822, cap: "别研究怎么告Etsy|先把证据留好", keys: ["证据留好"],
+      scene: { type: "cta", video: "26ea0c395744", from: 1, kicker: "OUR TAKE · 不构成法律意见", title: ["别想着告 Etsy", "先把证据留好"],
+               word: "Shopwright", url: "openaigrowth.com", note: "Etsy 政策速递" } },
+    { dur: 2.974, cap: "关注我，每天一条Etsy政策速递", keys: ["关注我"] },
+  ],
+};
