@@ -2194,3 +2194,27 @@ Etsy 付款政策（Etsy Payments Policy）写明：
 **话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy政策 #Etsy收款 #现金流
 
 **评论区引导**：你同意「Etsy 余额不是存款」吗？你被压过款吗，压了多久？
+
+## 知识讲解 KP.037 · 计算运费 Calculated shipping：只给美国和加拿大卖家
+
+- 成片：https://edit.openaigrowth.com/files/2ee10f309db88104bb76836b718fa0e15113ef8bbcd357719acf179cf79c3ee0/bdce06f9c8ca.mp4（33.3 秒）
+
+**封面**：自动算运费 国内卖家用不了
+**标题**：Etsy能自动算运费，可只给美国和加拿大卖家
+
+**正文**
+我们的看法：国内发货用不了计算运费，那就学它的算法——按打包后的尺寸和重量给运费模板定价，别拍脑袋填一个数。
+
+Etsy 帮助中心（How to Set Up Calculated Shipping）写明：
+📍 店铺在美国或加拿大、用 USPS、Global Postal Shipping 或加拿大邮政寄，才能用计算运费
+🧮 运费按你的位置、买家的位置、商品的尺寸和重量一起算，默认挑符合条件最便宜的寄法
+⚙️ 设置：Shop Manager › Settings › Shipping settings › 运费模板，运费一栏选 Calculate them for me
+📦 每个商品填重量和打包后的尺寸（例如叠好、还没装箱），模板里填发货邮编
+🏷 打包费、手续费可以算进商品价
+
+（规则以 Etsy 官方帮助中心为准；观点仅供参考）
+
+**话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy知识点 #Etsy运费
+
+**评论区引导**：你的运费是按包裹称重算的，还是全店一个价？评论区说说。
+
