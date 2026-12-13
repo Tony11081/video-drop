@@ -2244,3 +2244,26 @@ Etsy 帮助中心（What is the General Product Safety Regulation）写明：
 **话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy政策 #欧盟GPSR #欧盟负责人
 
 **评论区引导**：你的店欧盟订单占多少？你会配负责人，还是关掉欧盟？
+
+
+## 知识讲解 KP.038 · 下载商品信息 CSV：9 项信息一键导成一张表
+
+- 成片：https://edit.openaigrowth.com/files/2ee10f309db88104bb76836b718fa0e15113ef8bbcd357719acf179cf79c3ee0/ccce10a8686a.mp4（31.7 秒）
+
+**封面**：9项商品信息 一键导成表
+**标题**：Etsy在售商品一键导成表，9项信息全在里面
+
+**正文**
+我们的看法：官方没说这张表能传回 Etsy，别指望拿它批量上架——就当店铺体检表，每月导一份，对着查标签和价格。
+
+Etsy 帮助中心（How to Download Your Listing Information）写明：
+📍 入口：Shop Manager › Settings › Options › Download Data › Download CSV（原文只写了电脑端步骤）
+📋 在售商品的 9 项：标题、描述、价格、币种、数量、标签、材质、图片链接，加过 SKU 的还有 SKU
+💻 Excel、Numbers、谷歌表格都能打开
+❓ 草稿、下架、售罄的商品算不算，原文没写
+
+（规则以 Etsy 官方帮助中心为准；观点仅供参考）
+
+**话题**：#Etsy #Etsy卖家 #跨境电商 #Etsy知识点 #Etsy运营
+
+**评论区引导**：你多久把店里的标签和价格对一遍？评论区说说你的盘点办法。
