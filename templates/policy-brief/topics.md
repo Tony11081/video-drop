@@ -109,6 +109,8 @@
 
 - [x] EP.057（12-13）欧盟产品安全法规 GPSR：适用部分「交易者」卖家、不管卖家在哪（regardless of the seller's location）、范围欧盟+冰岛/挪威/列支敦士登+北爱尔兰、实物和数字商品都算（另有安全法规管的除外）、没有欧盟境内经营者产品不能投放欧盟市场、欧盟以外制造商可指定负责人（授权代表）、账户加 Economic Operator 和/或商品表单填 Manufacturers + Product safety info、交易者身份 Shop Manager › Sales channels › 铅笔 › Seller details 自己选（Etsy 不给建议）、Settings › Options › Choose how you sell to GPSR states 可关掉→那边买家买不了、Etsy 合作 Cert-Rep / International Associates（片中没提）（帮助中心 28211364687383 en-in 带标题地址读到（存档 12-08），页面没写更新日期和生效日期；How to Add an Economic Operator 19880002187927 读不了（PROVENANCE_REQUIRED），经营者要填哪些信息没讲；原文没写不填会怎样，片中明说；OUR TAKE：欧盟这扇门要么配负责人要么关掉，最差是装没看见，中国卖家最容易以为「人在国内店小不归欧盟管」，欧盟单少先关、单多负责人是门票，注明不构成法律意见），配音 c97325a62e77（第 1 轮；第 4 句开头约 0.9 秒停顿、第 15 句句号处 1.2 秒停顿；第 2 轮 cb516d15f6ff 两句停顿更长、总长更长，没用；两轮各排队约 15 分钟），成片 2530088edf6e（64.0 秒，-14.2 LUFS），素材 31218 / 42121，BGM 用 assets.mixkit.co/music/32/32.mp3。近 7 天官方变化：只有新条款 12-16 生效的 AI 训练争议报道（= EP.032/035/039），社区公告 WebFetch 读到的是 10-26 存档，没有新规；EP 文案见 douyin-copy.md
 
+- [ ] 进行中 · 2026-12-14 · 政策速递 EP.058：国际发货报关信息（帮助中心 360001987487 Information for Managing International Shipments）——美国单 DDP 才有购买保障、中国 DDP 承运商、美国 10 位 HTS、申报价值怎么填、报关信息卖家全责
+
 ## 知识讲解 · 已做 / 已占
 - [x] KP.000（11-06）样片：卖 20 美元 Etsy 拿走多少（上架费 $0.20、交易费 6.5% 含运费、美国支付手续费 3%+$0.25，合计约 11%），53 号收据拆账模板，可作为第一期发
 - [x] KP.001（11-06）13 个标签怎么填：每个商品最多 13 个、每个最多 20 字符可写短语、只能字母数字空格（' 和 - 不能开头）、属性里没有的词用标签补、用词多样（帮助中心 How to Use Tags to Get Found in Search 360000336307；OUR TAKE：颜色材质交给属性，标签留给买家的搜法），52 原文模板。原题写的「多词短语比单词好」原文没这么说，没讲
